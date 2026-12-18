@@ -8,7 +8,7 @@
 @font-face{font-family:Marker;src:url(data:font/woff2;base64,d09GMgABAAAAAAWcAAwAAAAACOwAAAVPAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAXBEIColUiBEBNgIkAygLFgAEIAWDJAcgDAcbQQdRlMxRmuxHQnYqc2EshJXUfzRN4+flW3EuHvDH2vt2iGqnatSQ2CUsMkJnRFindNNqKRLayfB42r8UQ9JmVAa5g8opzaQOHdrNHdMJRzO4+9/9EPofIBz2z19O39FoDhxTQ03sR2Nsund2YTSmYZqtiW2wQAMrDRAToCxqFzEJ+zoofOsEMT3GV4Wylv9wu7jEP2dRXUmt0diEAFvPT/t7AAZT3PJd+6JIp1S2Mf2XpfSsPwUTBv1AWJQ8O9d2axVVzEqVIUu+4qZQhULhJ9xtN1x3764AbkFoNushandkEDAMhEviOsgyX4rVWYQ05bEsrMxhC3NzAcqbqrbWwbZ7FBOQVxyiiml8I0nB8+m39GwqSxAf4zdJiqKSKABgSP8upFcObNKfDryNLKTdBKToBjyvYQmWwN8UU8XqSRwYlAx3gmBZBFAlVCtNX1w47ITw4GMME8Ioh3QCaP9938uQqT5h3z0fSHd3gcXWQISD/sPMe0HIAsGBDzGY2yDkCNoNSmaKYOuNZEkaL7nWKSX08fI+Z7yYqoHYclZDxu+96w1QczcIK9kiFtIrz8VAyAJOg/EaCoaHKHhemVYjGCXEgNeawlfKLyWLqWJAx9P4UZoOppGF24cXbAZN6qYhGt+7cDwQuRt5x/aB+TCYj1yk6WQaBwzzqD6J6xnMlTOQnmAJQFEkjaDMATdEIwiYl21xpuJgHZm3966/dngcFwqfHLik8/8UconOajC1EMlhl+xDalwhzzm1cipMdYaQzgtLIDe46XTqrqSW8mJ17ht1VV9ZV83YQ9/1D5tCBFFfXpcsJwySPINBLDEY8rrBX63DkFRWV4t+3OXjJHullftrubLPw3+NJm2QQ0/2PYxJO/aqsO5jzSR5x9VTjrTIiAJEGz3lrLhQzZOOp+0KKD0jKiyBgcfpEihLb8WHAuLvppil3o0POCTx9Pa32jQYKhUHlruVYOI7mT/WWURzm/0XX9UbPlahn2bPuOd5FAYWlnTKgAxcscIER9/sfqjc8ezwe05C8oGbR7tp8/vWz5wKU04vt8koS//Vg3RBD76743mA/9bH+xgHlLzhgLWYNIHwtxQ6b/5vMSl+R51Hp5il0nnqdySflhxUI6ExmSsMZHjHrfrqn3Vt7bXnIoNFDdZT7gCvIQvX3DyaswsTh16x9OtJj1jdB3tdn9/aETjEr+37ekitqd7+459yhYOKZ1qBbqkURY45YqVuuIWvOMAGKJ2xSOvrz1Pu5gUcErf4vw74lSOVqErk5E7ZlX0mvZq66Fe4O0lBWNj9+oP3ggrJyBatC6myl1eOIWQFfybKRhNSA3eot4nKW7JmYpfiZ9JlvaqtO3t1E9MvIDLfuI4gRUUtopmoxbiZTEWvete1fnJyxZcwgD7bQqIordqEBi2eP+tar0kJ23VL66De/6N4g/jva0OBqbdkISiJGlI0AXMO8pqIXA2sAghA+fz0PSmTd6rNkn4zQUwATI8idfXglLdyy+j/R/69CWPGjwAETAAHKATBNxaFxxjM/2OdPxse5ogAGB7n4WA1nwPiiwjI+DeBmMcAOX9a00H+Ui3JNCVhuyPGqj4xTQVkGyAnBbQ4xBVyGy4AiS2YprVFrW5syYF1tmyVwVaMh/ZnViyHRRk0tHS6tGjSrAfGTz1/mAhhwoXD1NHB9FHp0kEzmDC1GrBdtxCCadq0LS0mAt3Ep1pA5VUTNghRpCfxdfkBDZNQVOlQrzKpTTqNNg1OWhNI6KDaKYlg/mjCzXt31ioeUNalbi1v48OFCFPvPaCDE1zw1DzTqPExNK+WrwE=) format('woff2')}
 :root{color-scheme:light;--fh:112px;--m:74px}
 *{box-sizing:border-box;min-width:0}
-html{background:#173f38}
+html{background:#173f38;overscroll-behavior:none}
 body{margin:0;min-height:100vh;min-height:100dvh;display:grid;align-items:center;background:radial-gradient(120% 90% at 50% 0,#2d6e61,#173f38) fixed;color:#1a1a1a;font:500 17px/1.5 Poppins,system-ui,sans-serif;overflow-x:clip}
 [hidden]{display:none!important}
 main{position:relative;width:calc(100% - 40px);max-width:1000px;margin:40px auto;filter:drop-shadow(0 14px 20px rgba(0,0,0,.35))}
@@ -58,13 +58,12 @@ input::placeholder{color:#767676}
 #pdf{display:flex;align-items:center;justify-content:center;background:#f6c833;border-color:#f6c833;font-weight:700;text-decoration:none}
 @media(max-width:720px){:root{--fh:56px;--m:40px}body{align-items:start}main{width:calc(100% - 20px);max-width:520px;margin:max(12px,env(safe-area-inset-top)) auto 18px}
 #flap i{width:14px;height:14px;margin-left:-7px;bottom:9px}
-#in{grid-template-columns:minmax(0,1fr);grid-template-areas:"ttl" "lck" "pic" "rows";grid-template-rows:none;gap:8px;padding:calc(var(--fh) + 22px) 14px 20px}
+#in{grid-template-columns:minmax(0,1fr);grid-template-areas:"ttl" "lck" "rows" "pic";grid-template-rows:none;gap:8px;padding:calc(var(--fh) + 22px) 14px 20px}
 h1{font-size:clamp(26px,8.2vw,42px);line-height:1;text-align:center;white-space:nowrap;transform:rotate(-2deg)}
-#locks{justify-content:center;gap:34px;padding:15px 0 7px}#locks button{width:42px;height:52px}
-#stack{--w:min((100vw - 48px)*.72,320px);width:var(--w);margin:calc(8px + var(--w)*.025) auto calc(10px + var(--w)*.059)}
+#locks{justify-content:center;gap:34px;padding:15px 0 19px}#locks button{width:42px;height:52px}
+#stack{--w:min((100vw - 48px)*.72,320px);width:var(--w);margin:calc(10px + var(--w)*.025) auto calc(2px + var(--w)*.059)}
 input,#pdf,.go{height:56px}.go{width:48px}
 #final{align-self:center}}
-main.kb{transition:transform .18s ease-out}main.tight #stack{--w:min((100vw - 48px)*.6,250px)}
 @media(max-width:360px){input{font-size:17px}.go{width:42px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body><main id="env">
@@ -115,11 +114,7 @@ T('Top secret!',40,60,20,700,'#222');g.textAlign='center';g.fillStyle='#8c8c8c';
 let y=82.4;for(const k in C)if(S.g.includes(k)){const x=28.8+50*4.27*72/25.4+20;g.fillStyle=C[k][1];g.beginPath();g.arc((x+9)*q,y*q,8.5*q,0,7);g.fill();T(k,x+25,y-1,11,700,'#222');T(C[k][0],x+25,y+9,8.5,500,'#222');y+=28}
 $('sheet').src=$('slip').src=c.toDataURL('image/png');await $('slip').decode().catch(()=>{});const pf=new File([un(S.f)],'Top secret.pdf',{type:'application/pdf'});$('pdf').onclick=e=>{const tip=()=>{$('tip').hidden=false};if(!ios){if(touch)setTimeout(tip,1500);return}let ok=false;try{ok=navigator.canShare&&navigator.canShare({files:[pf]})}catch(x){}if(!ok){setTimeout(tip,1500);return}e.preventDefault();navigator.share({files:[pf]}).catch(x=>{if(x.name!=='AbortError')tip()})};$('pdf').href=URL.createObjectURL(pf);$('pdf').download='Top secret.pdf';fit();M.classList.add('opened');setTimeout(()=>{ready=true;M.classList.add('nudge');rows.forEach(r=>r.querySelector('.next').disabled=false);$('say').textContent='The envelope is open'},still?0:900)}
 const fit=()=>{const s=$('slip'),w=M.offsetWidth,k=Math.min(w*.84,(M.offsetHeight-34)*11/8.5);s.style.width=k+'px';s.style.left=(w-k)/2+'px'};addEventListener('resize',()=>M.hidden||fit());
-const vv=window.visualViewport;let kt=0;
-function dock(){const a=document.activeElement,R=document.documentElement,on=touch&&vv&&!M.hidden&&a&&a.matches('.row input')&&vv.height<R.clientHeight*.85&&vv.scale<1.05;
-M.classList.toggle('kb',!!on);M.classList.toggle('tight',!!on&&vv.height<430);if(!on){M.style.transform='';return}
-const top=M.offsetTop-scrollY,h=M.offsetHeight,d=h+20<=vv.height?vv.offsetTop+10-top:vv.offsetTop+vv.height-10-(top+h);M.style.transform=`translateY(${Math.round(d)}px)`}
-if(vv){vv.addEventListener('resize',dock);vv.addEventListener('scroll',dock);addEventListener('scroll',dock,{passive:true});document.addEventListener('focusin',()=>{clearTimeout(kt);kt=setTimeout(dock,350)});document.addEventListener('focusout',()=>{clearTimeout(kt);kt=setTimeout(dock,60)})}
+document.addEventListener('touchmove',e=>{const a=document.activeElement;if(a&&a.matches&&a.matches('.row input')&&e.cancelable)e.preventDefault()},{passive:false});
 const done=a=>Promise.all(a.map(x=>x.finished));
 async function final(){if(busy)return;busy=true;const F=$('final'),sl=$('slip'),sh=$('sheet');
 if(still){M.hidden=true;F.hidden=false;busy=false;return}
