@@ -64,6 +64,7 @@ h1{font-size:clamp(26px,8.2vw,42px);line-height:1;text-align:center;white-space:
 #stack{--w:min((100vw - 48px)*.72,320px);width:var(--w);margin:calc(8px + var(--w)*.025) auto calc(10px + var(--w)*.059)}
 input,#pdf,.go{height:56px}.go{width:48px}
 #final{align-self:center}}
+main.kb{transition:transform .18s ease-out}main.tight #stack{--w:min((100vw - 48px)*.6,250px)}
 @media(max-width:360px){input{font-size:17px}.go{width:42px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body><main id="env">
@@ -114,6 +115,11 @@ T('Top secret!',40,60,20,700,'#222');g.textAlign='center';g.fillStyle='#8c8c8c';
 let y=82.4;for(const k in C)if(S.g.includes(k)){const x=28.8+50*4.27*72/25.4+20;g.fillStyle=C[k][1];g.beginPath();g.arc((x+9)*q,y*q,8.5*q,0,7);g.fill();T(k,x+25,y-1,11,700,'#222');T(C[k][0],x+25,y+9,8.5,500,'#222');y+=28}
 $('sheet').src=$('slip').src=c.toDataURL('image/png');await $('slip').decode().catch(()=>{});const pf=new File([un(S.f)],'Top secret.pdf',{type:'application/pdf'});$('pdf').onclick=e=>{const tip=()=>{$('tip').hidden=false};if(!ios){if(touch)setTimeout(tip,1500);return}let ok=false;try{ok=navigator.canShare&&navigator.canShare({files:[pf]})}catch(x){}if(!ok){setTimeout(tip,1500);return}e.preventDefault();navigator.share({files:[pf]}).catch(x=>{if(x.name!=='AbortError')tip()})};$('pdf').href=URL.createObjectURL(pf);$('pdf').download='Top secret.pdf';fit();M.classList.add('opened');setTimeout(()=>{ready=true;M.classList.add('nudge');rows.forEach(r=>r.querySelector('.next').disabled=false);$('say').textContent='The envelope is open'},still?0:900)}
 const fit=()=>{const s=$('slip'),w=M.offsetWidth,k=Math.min(w*.84,(M.offsetHeight-34)*11/8.5);s.style.width=k+'px';s.style.left=(w-k)/2+'px'};addEventListener('resize',()=>M.hidden||fit());
+const vv=window.visualViewport;let kt=0;
+function dock(){const a=document.activeElement,R=document.documentElement,on=touch&&vv&&!M.hidden&&a&&a.matches('.row input')&&vv.height<R.clientHeight*.85&&vv.scale<1.05;
+M.classList.toggle('kb',!!on);M.classList.toggle('tight',!!on&&vv.height<430);if(!on){M.style.transform='';return}
+const top=M.offsetTop-scrollY,h=M.offsetHeight,d=h+20<=vv.height?vv.offsetTop+10-top:vv.offsetTop+vv.height-10-(top+h);M.style.transform=`translateY(${Math.round(d)}px)`}
+if(vv){vv.addEventListener('resize',dock);vv.addEventListener('scroll',dock);addEventListener('scroll',dock,{passive:true});document.addEventListener('focusin',()=>{clearTimeout(kt);kt=setTimeout(dock,350)});document.addEventListener('focusout',()=>{clearTimeout(kt);kt=setTimeout(dock,60)})}
 const done=a=>Promise.all(a.map(x=>x.finished));
 async function final(){if(busy)return;busy=true;const F=$('final'),sl=$('slip'),sh=$('sheet');
 if(still){M.hidden=true;F.hidden=false;busy=false;return}
